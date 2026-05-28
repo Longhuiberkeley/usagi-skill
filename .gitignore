@@ -1,0 +1,9 @@
+# Local research scratch (Kimi/DeepSeek drafts) — never publish
+temp/
+
+# Usagi build output
+export/
+
+# OS / editor cruft
+.DS_Store
+*.swp
